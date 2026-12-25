@@ -1,4 +1,6 @@
 @import "tailwindcss";
+/* Agent skill files contain class-like text that would otherwise ship as CSS. */
+@source not "../.claude";
 
 @theme {
   --font-display: var(--font-display);
