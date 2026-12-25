@@ -44,4 +44,5 @@ next-env.d.ts
 
 # agent skill output
 .taste-skill/
+motion-audits/
 __pycache__/
