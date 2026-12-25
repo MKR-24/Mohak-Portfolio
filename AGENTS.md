@@ -8,7 +8,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 
 The skills in `.claude/skills` overlap. When more than one applies:
 
-- `design-taste-frontend` leads on visual direction: layout, type, color.
+- `frontend-design` leads on visual direction and copy: layout, type, color, wording.
 - `design-motion-principles` leads on animation: what moves, timing, easing and reduced motion.
 - `ui-ux-pro-max` is for accessibility, UX and Next.js checks. Don't use its `--design-system` output to set the look.
 - Mohak's own instructions override all of them.

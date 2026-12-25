@@ -43,6 +43,5 @@ next-env.d.ts
 .vercel
 
 # agent skill output
-.taste-skill/
 motion-audits/
 __pycache__/
